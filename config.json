@@ -1,0 +1,435 @@
+{
+  "game_setting": {
+    "prefix": "-",
+    "default_language": "en",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "setup_channel": "1360994805022199958",
+    "name_coins": "NEXUS",
+    "start": false,
+    "admin": {
+      "description": {
+        "ar": "إدارة المسؤولين - إضافة أو إزالة",
+        "en": "Admin management - Add or remove"
+      },
+      "admins": [
+        "1312367220499943476"
+      ]
+    }
+  },
+  "admin_cmd": [
+    {
+      "name": "Aliases",
+      "description": {
+        "ar": "ادارة اختصارات الاوامر",
+        "en": "Manage command aliases"
+      },
+      "aliases": [
+        "aliases",
+        "اختصار"
+      ]
+    },
+    {
+      "name": "Reset_coins",
+      "description": {
+        "ar": "ازالة كل البيانات لكل المستخدمين",
+        "en": "Remove all data for all users"
+      },
+      "aliases": [
+        "reset",
+        "روسيت"
+      ]
+    },
+    {
+      "name": "Coins",
+      "description": {
+        "ar": "تغيير اسم عملة اللعبة",
+        "en": "Change the game currency name"
+      },
+      "aliases": [
+        "coins",
+        "نقاط"
+      ]
+    },
+    {
+      "name": "Language",
+      "description": {
+        "ar": "تغيير لغة النظام",
+        "en": "Change system language"
+      },
+      "aliases": [
+        "language",
+        "لغة"
+      ]
+    },
+    {
+      "name": "Prefix",
+      "description": {
+        "ar": "تغيير بريفيكس النظام",
+        "en": "Change system prefix"
+      },
+      "aliases": [
+        "prefix",
+        "بريفيكس"
+      ]
+    },
+    {
+      "name": "Setup",
+      "description": {
+        "ar": "تغيير غرفة اللعبة",
+        "en": "Change game channel"
+      },
+      "aliases": [
+        "setup",
+        "سيتوب"
+      ]
+    },
+    {
+      "name": "Enable",
+      "description": {
+        "ar": "تشغيل او تعطيل لعبة",
+        "en": "Turn on or off the game"
+      },
+      "aliases": [
+        "enable",
+        "اونابل"
+      ]
+    },
+    {
+      "name": "Add_coins",
+      "description": {
+        "ar": "اعطاء عملات الى المستخدم",
+        "en": "Give coins to the user"
+      },
+      "aliases": [
+        "give",
+        "اعطاء"
+      ]
+    },
+    {
+      "name": "Remove_coins",
+      "description": {
+        "ar": "ازالة عملات الى المستخدم",
+        "en": "Remove coins from the user"
+      },
+      "aliases": [
+        "remove",
+        "ازالة"
+      ]
+    }
+  ],
+  "game_list": [
+    {
+      "name": "Letters",
+      "description": {
+        "ar": "عد الحروف في الكلمة المعروضة! أول من يجيب صحيحًا يحصل على النقاط.",
+        "en": "Count the letters in the word! First correct answer wins points."
+      },
+      "enabled": true,
+      "aliase": [
+        "l",
+        "حروف"
+      ],
+      "cooldown": "20s",
+      "rewards": {
+        "win": 40,
+        "lose": 5
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "FastType",
+      "description": {
+        "ar": "اكتب الكلمة بسرعة بعد ظهورها! الفائز هو أول من يكتبها صحيحًا.",
+        "en": "Type the word quickly after it shows! First correct answer wins."
+      },
+      "enabled": true,
+      "aliase": [
+        "اسرع",
+        "سرعة"
+      ],
+      "cooldown": "15s",
+      "rewards": {
+        "win": 35
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Brands",
+      "description": {
+        "ar": "خمن اسم البراند من الشعار للفوز بالنقاط.",
+        "en": "Guess the brand from the logo to win points."
+      },
+      "enabled": true,
+      "aliase": [
+        "B",
+        "براند"
+      ],
+      "cooldown": "25s",
+      "rewards": {
+        "correct": 30,
+        "wrong": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Capitals",
+      "description": {
+        "ar": "اختر العاصمة الصحيحة للفوز بالنقاط.",
+        "en": "Choose the correct capital to win points."
+      },
+      "enabled": true,
+      "aliase": [
+        "C",
+        "عواصم"
+      ],
+      "cooldown": "25s",
+      "rewards": {
+        "correct": 30,
+        "wrong": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Emojie",
+      "description": {
+        "ar": "أسئلة عامة لاختبار معلوماتك.",
+        "en": "General knowledge quiz."
+      },
+      "enabled": true,
+      "aliase": [
+        "E",
+        "ايموجي"
+      ],
+      "cooldown": "25s",
+      "rewards": {
+        "correct": 30,
+        "wrong": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Zer",
+      "description": {
+        "ar": "اضغط الزر الملون بسرعة! تجنب الأحمر.",
+        "en": "Press the colored button fast! Avoid red ones."
+      },
+      "enabled": true,
+      "aliase": [
+        "b",
+        "اسرع"
+      ],
+      "cooldown": "15s",
+      "rewards": {
+        "win": 20,
+        "lose": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Disassemble",
+      "description": {
+        "ar": "فك الكلمة إلى حروف صحيحة للفوز.",
+        "en": "Disassemble the word into correct letters to win."
+      },
+      "enabled": true,
+      "aliase": [
+        "Unscramble",
+        "فكك"
+      ],
+      "cooldown": "20s",
+      "rewards": {
+        "win": 30
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Flags",
+      "description": {
+        "ar": "خمن الدولة من العلم للفوز بالنقاط.",
+        "en": "Guess the country by its flag to win."
+      },
+      "enabled": true,
+      "aliase": [
+        "FlagsGame",
+        "اعلام"
+      ],
+      "cooldown": "20s",
+      "rewards": {
+        "win": 40
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Reverse",
+      "description": {
+        "ar": "اكتب الكلمة المعكوسة بشكل صحيح للفوز.",
+        "en": "Type the reversed word correctly to win."
+      },
+      "enabled": true,
+      "aliase": [
+        "Reverse",
+        "اعكس"
+      ],
+      "cooldown": "15s",
+      "rewards": {
+        "win": 25
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Character",
+      "description": {
+        "ar": "اكتشف الكلمة من الصورة مع الحرف الناقص.",
+        "en": "Find the word from the image with the missing letter."
+      },
+      "enabled": true,
+      "aliase": [
+        "L",
+        "حرف"
+      ],
+      "cooldown": "10s",
+      "rewards": {
+        "win": 20
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Color",
+      "description": {
+        "ar": "اختر اللون الصحيح للفوز بالنقاط.",
+        "en": "Choose the correct color to win points."
+      },
+      "enabled": true,
+      "aliase": [
+        "C",
+        "الوان"
+      ],
+      "cooldown": "10s",
+      "rewards": {
+        "win": 20,
+        "lose": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "HoldMe",
+      "description": {
+        "ar": "اضغط على الشبح قبل أن يختفي! جولات محدودة.",
+        "en": "Click the ghost before it disappears! Limited rounds."
+      },
+      "enabled": true,
+      "aliase": [
+        "C",
+        "امسكني"
+      ],
+      "cooldown": "10s",
+      "rewards": {
+        "win": 20,
+        "lose": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Math",
+      "description": {
+        "ar": "حل السؤال الرياضي للفوز بالنقاط.",
+        "en": "Solve the math question to win points."
+      },
+      "enabled": true,
+      "aliase": [
+        "M",
+        "مات"
+      ],
+      "cooldown": "10s",
+      "rewards": {
+        "win": 20,
+        "lose": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Merge",
+      "description": {
+        "ar": "ادمج الحروف لتكوين الكلمة الصحيحة.",
+        "en": "Merge the letters to form the correct word."
+      },
+      "enabled": true,
+      "aliase": [
+        "M",
+        "ادمج"
+      ],
+      "cooldown": "10s",
+      "rewards": {
+        "win": 20,
+        "lose": 10
+      },
+      "start_timer": "8s"
+    },
+    {
+      "name": "Ranking",
+      "description": {
+        "ar": "رتب الأرقام حسب المطلوب للفوز.",
+        "en": "Arrange the numbers as instructed to win."
+      },
+      "enabled": true,
+      "aliase": [
+        "ترتيب"
+      ],
+      "cooldown": "10s",
+      "rewards": {
+        "win": 20,
+        "lose": 10
+      },
+      "start_timer": "8s"
+    }
+  ],
+  "public_commands": [
+    {
+      "name": "Help",
+      "description": {
+        "ar": "اظهار معلومات كل الاوامر",
+        "en": "Show information for all commands"
+      },
+      "aliases": [
+        "help",
+        "هيلب"
+      ]
+    },
+    {
+      "name": "Show_coins",
+      "description": {
+        "ar": "اظهار عملات شخص معين",
+        "en": "Show a specific person's coins"
+      },
+      "aliases": [
+        "show",
+        "اظهار"
+      ]
+    },
+    {
+      "name": "Leaderboard",
+      "description": {
+        "ar": "اعلى المتصدرين بالعملة",
+        "en": "Top Leaderboards by Coins"
+      },
+      "aliases": [
+        "leaderboard",
+        "متصدر"
+      ]
+    },
+    {
+      "name": "Ping",
+      "description": {
+        "ar": "اختبار سرعة واستجابة الاتصال",
+        "en": "Connection speed and response test"
+      },
+      "aliases": [
+        "ping",
+        "احسب"
+      ]
+    }
+  ]
+}
